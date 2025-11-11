@@ -5,7 +5,7 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/zainalicheema](https://github.com/zainalicheema)
 
-- 💬 Ask me about **React.js,Node.js,Express.js,MongoDB**
+- 💬 Ask me about **React.js,Node.js,Express.js,MongoDB,Python**
 
 - 📫 How to reach me **zainalicheema9@gmail.com**
 
