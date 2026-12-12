@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Zain Ali Cheema</h1>
-<h3 align="center">Web Developer → Aspiring Data Engineer | Learning Python & SQL</h3>
+<h3 align="center">Web Developer → Aspiring Data Engineer | Python · SQL · Data Analytics</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/zainalicheema9/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:zainalicheema9@gmail.com.com">
+  <a href="mailto:zainalicheema9@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <img src="https://img.shields.io/badge/Location-Birmingham,%20UK-2E7D32?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
@@ -15,14 +15,14 @@
 
 ## 🧑‍💻 About Me
 
-I'm a former **web developer** starting my journey into **data engineering**.
+I'm a former **web developer** moving into **data engineering**.
 
-While building websites, I became curious about the data behind them: how it's stored, moved and used. That curiosity led me to start learning data engineering from the ground up.
+While building websites, I became curious about the data behind them: how it's stored, moved and turned into useful insights. That curiosity led me to focus on databases, data analysis and data engineering.
 
 - 🎓 Studying at **Birmingham City University**
 - 🔄 Moving from **Web Development** to **Data Engineering**
-- ✅ Learned the **basics of Python and SQL**
-- 🌱 Now practising with small data projects and building my skills step by step
+- 🗄️ Working with **Python and SQL** for databases and data analysis
+- 📊 Completed projects in **Advanced Databases** and **Data Mining**
 - 💼 Open to **Data Engineering internships and entry-level roles** in the UK
 - 📫 Always happy to connect with people in data and tech
 
@@ -30,10 +30,13 @@ While building websites, I became curious about the data behind them: how it's s
 
 ## 🛠️ Skills
 
-**Data (Beginner)**
+**Data**
 
-![Python](https://img.shields.io/badge/Python-Basics-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-Basics-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Database Design](https://img.shields.io/badge/Database%20Design-336791?style=flat-square&logo=databricks&logoColor=white)
+![Data Mining](https://img.shields.io/badge/Data%20Mining-FF6F00?style=flat-square&logo=scikitlearn&logoColor=white)
+![Data Analytics](https://img.shields.io/badge/Data%20Analytics-2E7D32?style=flat-square&logo=googleanalytics&logoColor=white)
 
 **Web Development (Background)**
 
@@ -52,25 +55,36 @@ While building websites, I became curious about the data behind them: how it's s
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| [**SQL Practice**](https://github.com/YOUR-USERNAME/sql-practice) | SQL queries I've written while learning — SELECT, JOINs, GROUP BY and more | SQL |
-| [**Python Basics**](https://github.com/YOUR-USERNAME/python-basics) | Python exercises and small scripts from my learning journey | Python |
-| [**Web Project**](https://github.com/YOUR-USERNAME/REPO-NAME) | A website I built during my web development work | HTML, CSS, JavaScript |
+### 🍔 Cloud Kitchen Operations & Food Delivery Performance Analytics
+**Module:** Advanced Databases
+
+Designed and built a relational database to manage cloud kitchen operations and analyse food delivery performance. Used SQL to track orders, delivery times and kitchen efficiency, turning operational data into clear performance insights.
+
+`SQL` `Database Design` `Data Modelling` `Analytics`
+
+---
+
+### 📈 Loft25 Group — Company Dataset Analysis
+**Module:** Data Mining
+
+Analysed a real company dataset from Loft25 Group using data mining techniques. Cleaned and explored the data to uncover patterns, trends and insights that support business decision-making.
+
+`Python` `Data Mining` `Data Cleaning` `Data Analysis`
 
 ---
 
 ## 📈 My Learning Path
 
-- [x] Python basics
-- [x] SQL basics
+- [x] Python
+- [x] SQL
+- [x] Advanced Databases
+- [x] Data Mining
 - [ ] Data analysis with Pandas
-- [ ] Databases & data modelling (PostgreSQL)
-- [ ] Building my first ETL pipeline
+- [ ] Building ETL pipelines
 - [ ] Workflow orchestration (Apache Airflow)
-- [ ] Cloud basics (AWS / Azure)
+- [ ] Cloud data engineering (AWS / Azure)
 
 ---
 
@@ -84,5 +98,5 @@ While building websites, I became curious about the data behind them: how it's s
 ---
 
 <p align="center">
-  <i>"Every expert was once a beginner — learning one query at a time."</i>
+  <i>"Turning raw data into useful insights — one query at a time."</i>
 </p>
